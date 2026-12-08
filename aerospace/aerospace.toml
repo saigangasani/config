@@ -31,7 +31,7 @@ automatically-unhide-macos-hidden-apps = true
 
 # List of workspaces that should stay alive even when they contain no windows,
 # even when they are invisible.
-persistent-workspaces = ["b", "v"]
+persistent-workspaces = ["c", "b", "v"]
 
 focus-follows-mouse.enabled = true
 
@@ -94,11 +94,11 @@ gaps.outer.right =      0
     alt-minus = 'resize smart -50'
     alt-equal = 'resize smart +50'
 
-    alt-1 = 'workspace 1'
+    alt-c = 'workspace c'
     alt-b = 'workspace b'
     alt-v = 'workspace v'
 
-    alt-shift-1 = 'move-node-to-workspace 1'
+    alt-shift-c = 'move-node-to-workspace 1'
     alt-shift-b = 'move-node-to-workspace b'
     alt-shift-v = 'move-node-to-workspace v'
 
