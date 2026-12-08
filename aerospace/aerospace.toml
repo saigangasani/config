@@ -98,7 +98,7 @@ gaps.outer.right =      0
     alt-b = 'workspace b'
     alt-v = 'workspace v'
 
-    alt-shift-c = 'move-node-to-workspace 1'
+    alt-shift-c = 'move-node-to-workspace c'
     alt-shift-b = 'move-node-to-workspace b'
     alt-shift-v = 'move-node-to-workspace v'
 
